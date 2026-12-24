@@ -1,6 +1,6 @@
 # X Post Assets (`dpk-jr/x-post-gemini`)
 
-High-resolution visual assets for X (Twitter) posts. Every collection includes individual PNG files and a `.zip` archive for one-click download.
+High-resolution visual assets for X (Twitter) posts. Every collection includes individual PNG files, a `preview_sheet.png`, and a `.zip` archive (containing only the clean PNGs for upload).
 
 ## 5 Visual Methods ([Full Guide & Samples](./formats/README.md))
 
@@ -17,16 +17,16 @@ Download all 5 sample references: [`formats/samples/samples.zip`](./formats/samp
 ## Published Collections
 
 ### 1. [`01-top-revenue-chains/`](./01-top-revenue-chains)
-- **Download all:** [`01-top-revenue-chains.zip`](./01-top-revenue-chains/01-top-revenue-chains.zip)
+- **Download all:** [`01-top-revenue-chains.zip`](./01-top-revenue-chains/01-top-revenue-chains.zip) · **Preview:** [`preview_sheet.png`](./01-top-revenue-chains/preview_sheet.png)
 - **Format:** `1080×1440 px` (3:4) · **Source:** DefiLlama (1Y Chain Revenue)
 - **Hook:** `blockchains with the most revenue over the past year`
 
 ### 2. [`02-top-meme-coins-ath/`](./02-top-meme-coins-ath)
-- **Download all:** [`02-top-meme-coins-ath.zip`](./02-top-meme-coins-ath/02-top-meme-coins-ath.zip)
+- **Download all:** [`02-top-meme-coins-ath.zip`](./02-top-meme-coins-ath/02-top-meme-coins-ath.zip) · **Preview:** [`preview_sheet.png`](./02-top-meme-coins-ath/preview_sheet.png)
 - **Format:** `many carousel` (`800×4000 px`, `1:5`)
 - **Hook:** `meme coins with the highest market cap of all time`
 
 ### 3. [`03-perp-dex-10k-fee/`](./03-perp-dex-10k-fee)
-- **Download all:** [`03-perp-dex-10k-fee.zip`](./03-perp-dex-10k-fee/03-perp-dex-10k-fee.zip)
+- **Download all:** [`03-perp-dex-10k-fee.zip`](./03-perp-dex-10k-fee/03-perp-dex-10k-fee.zip) · **Preview:** [`preview_sheet.png`](./03-perp-dex-10k-fee/preview_sheet.png)
 - **Format:** `kartu animasi` (`1080×1920 px`, `9:16`)
 - **Hook:** `here is how much you pay to trade $10,000 on these perp DEXs (open + close)`

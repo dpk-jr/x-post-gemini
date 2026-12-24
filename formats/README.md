@@ -1,6 +1,6 @@
 # Visual Format Playbook (X / Twitter)
 
-Standar baku 5 metode gambar untuk konten X. Semua teks di dalam gambar dan *hook* menggunakan **Bahasa Inggris**, dirender **resolusi tinggi** (di bawah batas `4096 px` X), dan dikemas bersama file `.zip`.
+Standar baku 5 metode gambar untuk konten X. Semua teks di dalam gambar dan *hook* menggunakan **Bahasa Inggris**, dirender **resolusi tinggi** (di bawah batas `4096 px` X), serta setiap folder koleksi menyertakan `preview_sheet.png` dan file `.zip` (berisi PNG satuan siap upload).
 
 Unduh semua sampel sekaligus: [`samples.zip`](./samples/samples.zip)
 

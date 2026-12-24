@@ -2,14 +2,15 @@
 
 High-resolution visual assets for X (Twitter) posts. Every collection includes individual PNG files and a `.zip` archive for one-click download.
 
-## 4 Visual Methods ([Full Guide & Samples](./formats/README.md))
+## 5 Visual Methods ([Full Guide & Samples](./formats/README.md))
 
 1. **`many carousel`** (`1:5`, `800×4000 px`) — dark-gradient vertical strips for rankings or polls ([sample](./formats/samples/01_many_carousel.png))
 2. **`treemap`** (`4:5`, `1600×2000 px`) — single proportional grid (`area ∝ √value`) for market dominance ([sample](./formats/samples/02_treemap.png))
 3. **`kartu animasi`** (`9:16`, `1080×1920 px`) — step-by-step fintech flow / simulation cards ([sample](./formats/samples/03_kartu_animasi.jpg))
 4. **`poster infografis`** (`3:16`, `750×4000 px`) — bright color-blocked educational diagrams + takeaway box ([sample](./formats/samples/04_poster_infografis.jpg))
+5. **`bento 2x2`** (`5:7`, `1470×2048 px`) — 2×2 4-panel case study / moodboard collage per slide ([sample](./formats/samples/05_bento_2x2.jpg))
 
-Download all 4 sample references: [`formats/samples/samples.zip`](./formats/samples/samples.zip)
+Download all 5 sample references: [`formats/samples/samples.zip`](./formats/samples/samples.zip)
 
 ---
 

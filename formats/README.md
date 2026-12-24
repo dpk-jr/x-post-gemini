@@ -1,6 +1,6 @@
 # Visual Format Playbook (X / Twitter)
 
-Standar baku 4 metode gambar untuk konten X. Semua teks di dalam gambar dan *hook* menggunakan **Bahasa Inggris**, dirender **resolusi tinggi** (di bawah batas `4096 px` X), dan dikemas bersama file `.zip`.
+Standar baku 5 metode gambar untuk konten X. Semua teks di dalam gambar dan *hook* menggunakan **Bahasa Inggris**, dirender **resolusi tinggi** (di bawah batas `4096 px` X), dan dikemas bersama file `.zip`.
 
 Unduh semua sampel sekaligus: [`samples.zip`](./samples/samples.zip)
 
@@ -14,6 +14,7 @@ Unduh semua sampel sekaligus: [`samples.zip`](./samples/samples.zip)
 | 2 | **`treemap`** | `4:5` (`1600 × 2000 px`) | 1 PNG | Dominasi & pangsa pasar sekali lihat |
 | 3 | **`kartu animasi`** | `9:16` (`1080 × 1920 px`) | 6–10 PNG | Simulasi uang / biaya *step-by-step* |
 | 4 | **`poster infografis`** | `3:16` (`750 × 4000 px`) | ~10 PNG | Edukasi visual / *cheat sheet* (*high bookmark*) |
+| 5 | **`bento 2x2`** | `5:7` (`1470 × 2048 px`) | 4–6 PNG | Mini *case study* / *moodboard* 4-panel per slide |
 
 ---
 
@@ -72,3 +73,17 @@ Unduh semua sampel sekaligus: [`samples.zip`](./samples/samples.zip)
 * **Sampel:**
 
 ![poster infografis sample](./samples/04_poster_infografis.jpg)
+
+---
+
+## 5. `bento 2x2`
+* **Referensi:** `@CedrikStephen`
+* **Spesifikasi:** `1470 × 2048 px` (rasio ~`5:7`), 4–6 gambar PNG (1 gambar = 4 kartu *bento*).
+* **Anatomi Gambar:**
+  * Bingkai putih tipis membagi 1 gambar menjadi **grid 2×2** berisi 4 kartu vertikal membulat.
+  * Setiap panel punya peran berbeda: (1) *Hook/Headline* besar, (2) Logo & narasi utama, (3) Bukti UI / data / *mockup* produk, (4) Kartu ringkasan / aktivitas / statistik.
+  * Palet tiap *slide* konsisten (kombinasi gelap + krem + 1–2 warna aksen), menghasilkan **rasio *bookmark* sangat tinggi (~92%)**.
+* **Gaya Hook:** *Proof-of-work* + kurasi singkat di post utama, lalu link/CTA diletakkan di *self-reply* pertama.
+* **Sampel:**
+
+![bento 2x2 sample](./samples/05_bento_2x2.jpg)

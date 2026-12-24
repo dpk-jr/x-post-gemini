@@ -25,3 +25,8 @@ Download all 5 sample references: [`formats/samples/samples.zip`](./formats/samp
 - **Download all:** [`02-top-meme-coins-ath.zip`](./02-top-meme-coins-ath/02-top-meme-coins-ath.zip)
 - **Format:** `many carousel` (`800×4000 px`, `1:5`)
 - **Hook:** `meme coins with the highest market cap of all time`
+
+### 3. [`03-perp-dex-10k-fee/`](./03-perp-dex-10k-fee)
+- **Download all:** [`03-perp-dex-10k-fee.zip`](./03-perp-dex-10k-fee/03-perp-dex-10k-fee.zip)
+- **Format:** `kartu animasi` (`1080×1920 px`, `9:16`)
+- **Hook:** `here is how much you pay to trade $10,000 on these perp DEXs (open + close)`

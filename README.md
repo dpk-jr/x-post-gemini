@@ -1,19 +1,26 @@
 # X Post Assets (`dpk-jr/x-post-gemini`)
 
-High-resolution visual assets for X (Twitter) posts. Each collection includes individual PNG files and a ready-to-download `.zip` archive.
+High-resolution visual assets for X (Twitter) posts. Every collection includes individual PNG files and a `.zip` archive for one-click download.
 
-## Collections
+## 4 Visual Methods ([Full Guide & Samples](./formats/README.md))
+
+1. **`many carousel`** (`1:5`, `800×4000 px`) — dark-gradient vertical strips for rankings or polls ([sample](./formats/samples/01_many_carousel.png))
+2. **`treemap`** (`4:5`, `1600×2000 px`) — single proportional grid (`area ∝ √value`) for market dominance ([sample](./formats/samples/02_treemap.png))
+3. **`kartu animasi`** (`9:16`, `1080×1920 px`) — step-by-step fintech flow / simulation cards ([sample](./formats/samples/03_kartu_animasi.jpg))
+4. **`poster infografis`** (`3:16`, `750×4000 px`) — bright color-blocked educational diagrams + takeaway box ([sample](./formats/samples/04_poster_infografis.jpg))
+
+Download all 4 sample references: [`formats/samples/samples.zip`](./formats/samples/samples.zip)
+
+---
+
+## Published Collections
 
 ### 1. [`01-top-revenue-chains/`](./01-top-revenue-chains)
 - **Download all:** [`01-top-revenue-chains.zip`](./01-top-revenue-chains/01-top-revenue-chains.zip)
-- **Format:** Carousel (`1080×1440 px`, 3:4)
-- **Source:** DefiLlama (1Y Chain Revenue)
-- **Suggested Hook:** `blockchains with the most revenue over the past year`
+- **Format:** `1080×1440 px` (3:4) · **Source:** DefiLlama (1Y Chain Revenue)
+- **Hook:** `blockchains with the most revenue over the past year`
 
 ### 2. [`02-top-meme-coins-ath/`](./02-top-meme-coins-ath)
 - **Download all:** [`02-top-meme-coins-ath.zip`](./02-top-meme-coins-ath/02-top-meme-coins-ath.zip)
-- **Format:** Banyak Carousel (`800×4000 px`, 1:5 — max sharpness under X's 4096px limit)
-- **Metrics:** Rank, Ticker, ATH Market Cap, Chain, Year, Drawdown from ATH
-- **Suggested Hooks:**
-  - `meme coins with the highest market cap of all time`
-  - `the biggest meme coins ever by all-time high market cap (almost all of them are down 90%+ today💀)`
+- **Format:** `many carousel` (`800×4000 px`, `1:5`)
+- **Hook:** `meme coins with the highest market cap of all time`

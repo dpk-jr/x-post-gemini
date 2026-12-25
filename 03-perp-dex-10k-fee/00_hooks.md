@@ -1,5 +1,7 @@
 # X Post Hook Suggestions — Perp DEX $10,000 Trade Fee Check
 
+## Main Post Hooks (Choose 1)
+
 1. **Direct Simulation (`@bigchog` style)**
    ```text
    here is how much you pay to trade $10,000 on these perp DEXs (open + close)
@@ -26,3 +28,18 @@
    ```text
    zero-fee perp DEXs vs hyperliquid, aster, and jupiter — real cost on a $10k round-trip trade
    ```
+
+## Self-Reply Drafts (Optional Follow-Up)
+
+* **Methodology & Caveats:**
+  ```text
+  Assumes base-tier taker (market order) open + close on a $10,000 notional position.
+
+  Note: 0% fee venues (Lighter Standard, Variational, Paradex Retail) earn via quote spread / taker latency instead of explicit protocol fees.
+  ```
+* **Engagement Question:**
+  ```text
+  Do you prefer paying 0.045% taker fee for deep orderbook liquidity, or 0% fee with spread/delay?
+
+  Drop your go-to perp DEX below 👇
+  ```

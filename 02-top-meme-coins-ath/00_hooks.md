@@ -1,5 +1,7 @@
 # X Post Hook Suggestions — Top 10 Meme Coins by ATH Market Cap
 
+## Main Post Hooks (Choose 1)
+
 1. **Minimalist (`@_Jamisky` style)**
    ```text
    meme coins with the highest market cap of all time
@@ -26,3 +28,18 @@
    ```text
    every cycle mints new multi-billion dollar memes. almost none hold the peak.
    ```
+
+## Self-Reply Drafts (Optional Follow-Up)
+
+* **Methodology & Context:**
+  ```text
+  Ranked by peak circulating market cap (CoinGecko / historical ATH data). Drawdown shows current market cap vs peak.
+
+  Only 1 out of 10 is down less than 90% right now ($PEPE at -86%).
+  ```
+* **Engagement Question:**
+  ```text
+  Solana took 6 out of the top 10 spots, while 2021 OGs ($DOGE & $SHIB) still hold #1 and #2.
+
+  Bookmark this before the next meme cycle starts.
+  ```

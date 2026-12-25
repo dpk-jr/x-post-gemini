@@ -1,6 +1,6 @@
 # X Post Assets (`dpk-jr/x-post-gemini`)
 
-High-resolution visual assets for X (Twitter) posts. Every collection starts with `00_<topic>.zip`, `00_preview_sheet.png`, and `00_hooks.md` (5+ English X post hook suggestions) at the top of its folder, followed by the individual PNGs ready for upload.
+High-resolution visual assets for X (Twitter) posts. See [`RULES.md`](./RULES.md) for all workflow, design, and packaging rules. Every collection starts with `00_<topic>.zip`, `00_preview_sheet.png`, and `00_hooks.md` (5+ English hooks & self-reply drafts) at the top of its folder.
 
 ## 5 Visual Methods ([Full Guide & Samples](./formats/README.md))
 

@@ -17,14 +17,13 @@ Aturan resmi alur kerja, desain, copywriting, dan pengemasan aset untuk post X.
 8. **Color shading relevan:** Sesuaikan palet warna/gradasi dengan identitas masing-masing brand/proyek dan lakukan pengecekan visual (*QA*) sebelum *push*.
 9. **Data live & terverifikasi:** Ambil data terbaru dari sumber tepercaya (DefiLlama, CoinGecko, dokumen resmi protokol, dll.).
 
-## 4. 6 Metode Gambar Resmi ([Detail & Sampel](./formats/README.md))
+## 4. 5 Metode Gambar Resmi ([Detail & Sampel](./formats/README.md))
 10. Rotasikan metode sesuai kecocokan topik:
     * **`many carousel`** (`1:5`, `800×4000 px`, 10–20 PNG) — ranking cepat / *poll* komunitas
     * **`treemap`** (`4:5`, `1600×2000 px`, 1 PNG) — dominasi & pangsa pasar sekali lihat
     * **`kartu animasi`** (`9:16`, `1080×1920 px`, 6–10 PNG) — simulasi alur *step-by-step* (`1 → 2 → 3`)
     * **`poster infografis`** (`3:16`, `750×4000 px`, ~10 PNG) — poster edukasi warna cerah + kotak *takeaway*
     * **`bento 2x2`** (`5:7`, `1470×2048 px`, 4–6 PNG) — grid 2×2 (4 panel per *slide*) untuk mini *case study*
-    * **`poster tema`** (`3:4`, `1500×2000 px`, 10–20 PNG) — *tribute / worldbuilding* ekosistem bergaya *Technical Blueprint*
 
 ## 5. Struktur Repo & Penamaan `00_`
 11. **Semua hasil langsung di-*push* ke `dpk-jr/x-post-gemini` (`main`)** dalam folder bernomor urut (`01-...`, `02-...`, dst.).

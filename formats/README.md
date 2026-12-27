@@ -1,6 +1,6 @@
 # Visual Format Playbook (X / Twitter)
 
-Standar baku 5 metode gambar untuk konten X. Semua teks di dalam gambar dan *hook* menggunakan **Bahasa Inggris**, dirender **resolusi tinggi** (di bawah batas `4096 px` X), serta setiap folder koleksi menyertakan `00_hooks.md` (minimal 5 saran *hook* X), `00_preview_sheet.png`, dan `00_<topik>.zip` di urutan paling atas (berisi PNG satuan siap upload).
+Standar baku 6 metode gambar untuk konten X. Semua teks di dalam gambar dan *hook* menggunakan **Bahasa Inggris**, dirender **resolusi tinggi** (di bawah batas `4096 px` X), dengan optimasi PNG *lossless*, serta setiap folder koleksi menyertakan `00_hooks.md` (minimal 5 saran *hook* X + 2–3 draf *self-reply*), `00_preview_sheet.png`, dan `00_<topik>.zip` di urutan paling atas.
 
 Unduh semua sampel sekaligus: [`00_samples.zip`](./samples/00_samples.zip)
 
@@ -15,6 +15,7 @@ Unduh semua sampel sekaligus: [`00_samples.zip`](./samples/00_samples.zip)
 | 3 | **`kartu animasi`** | `9:16` (`1080 × 1920 px`) | 6–10 PNG | Simulasi uang / biaya *step-by-step* |
 | 4 | **`poster infografis`** | `3:16` (`750 × 4000 px`) | ~10 PNG | Edukasi visual / *cheat sheet* (*high bookmark*) |
 | 5 | **`bento 2x2`** | `5:7` (`1470 × 2048 px`) | 4–6 PNG | Mini *case study* / *moodboard* 4-panel per slide |
+| 6 | **`poster tema`** | `3:4` (`1500 × 2000 px`) | 10–20 PNG | *Tribute / worldbuilding* ekosistem bertema seragam (*blueprint*) |
 
 ---
 
@@ -50,7 +51,7 @@ Unduh semua sampel sekaligus: [`00_samples.zip`](./samples/00_samples.zip)
 * **Referensi:** `@bigchog`
 * **Spesifikasi:** `1080 × 1920 px` (`9:16`), 6–10 kartu PNG (~2 kartu tampak berdampingan di *feed* X).
 * **Anatomi Kartu:**
-  * Latar gelap bernuansa warna brand.
+  * Latar gelap bernuansa warna brand + garis grid tipis.
   * Header ikon + nama platform di kiri atas.
   * Alur vertikal 3 kotak (`1 INPUT` → `2 FEE / CHANGE` → `3 NET RESULT`) dihubungkan panah ke bawah.
   * 1 *pill* catatan biaya tersembunyi atau keunggulan di paling bawah (misal `$0 gas` hijau vs `+ gas & priority`).
@@ -87,3 +88,18 @@ Unduh semua sampel sekaligus: [`00_samples.zip`](./samples/00_samples.zip)
 * **Sampel:**
 
 ![bento 2x2 sample](./samples/05_bento_2x2.jpg)
+
+---
+
+## 6. `poster tema`
+* **Referensi (diadaptasi & divariasikan dari):** `@MixemaCrypto`
+* **Spesifikasi:** `1500 × 2000 px` (`3:4`), 10–20 kartu PNG.
+* **Anatomi Kartu (*Technical Blueprint Variation*):**
+  * Latar biru tua arsip (*deep cyanotype* `#061224`) dengan grid presisi mayor/minor, bingkai tipis, dan *corner brackets*.
+  * Header teknis tipis (`SPEC-01 // CATEGORY` di kiri, `BLUEPRINT EDITION` di kanan).
+  * Tengah: emblem/logo proyek bergaya *wireframe schematic* putih-cyan di dalam lingkaran kalibrasi & *callout* teknis.
+  * Bawah: nama proyek besar + subjudul tema/lore (*WORLD SETTLEMENT COMPUTER*) + baris kaki `EST. YEAR // TYPE`. Tanpa angka finansial.
+* **Gaya Hook:** 1 baris singkat menyebut ekosistem & edisi temanya (contoh: `ethereum builders, blueprint edition.`).
+* **Sampel:**
+
+![poster tema sample](./samples/06_poster_tema.png)

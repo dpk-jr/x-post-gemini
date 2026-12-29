@@ -1,20 +1,23 @@
 # Visual Format Playbook (X / Twitter)
 
-Standar baku 5 metode gambar untuk konten X. Semua teks di dalam gambar dan *hook* menggunakan **Bahasa Inggris**, dirender **resolusi tinggi** (di bawah batas `4096 px` X), dengan optimasi PNG *lossless*, serta setiap folder koleksi menyertakan `00_hooks.md` (minimal 5 saran *hook* X + 2–3 draf *self-reply*), `00_preview_sheet.png`, dan `00_<topik>.zip` di urutan paling atas.
+Standar baku 8 metode gambar untuk konten X. Semua teks di dalam gambar dan *hook* menggunakan **Bahasa Inggris**, dirender **resolusi tinggi** (di bawah batas `4096 px` X), dengan optimasi PNG *lossless*, serta setiap folder koleksi menyertakan `00_hooks.md` (minimal 5 saran *hook* X + 2–3 draf *self-reply*), `00_preview_sheet.png`, dan `00_<topik>.zip` di urutan paling atas.
 
-Unduh semua sampel sekaligus: [`00_samples.zip`](./samples/00_samples.zip)
+Lihat katalog semua 8 metod sekaligus: [`00_preview_sheet.png`](./samples/00_preview_sheet.png) · Unduh semua sampel: [`00_samples.zip`](./samples/00_samples.zip)
 
 ---
 
 ## Ringkasan Cepat
 
-| # | Nama Metode | Rasio & Resolusi Target | Jumlah Gambar | Fungsi Utama |
-|---|---|---|---|---|
-| 1 | **`many carousel`** | `1:5` (`800 × 4000 px`) | 10–20 PNG | Ranking cepat / *poll* komunitas |
-| 2 | **`treemap`** | `4:5` (`1600 × 2000 px`) | 1 PNG | Dominasi & pangsa pasar sekali lihat |
-| 3 | **`kartu animasi`** | `9:16` (`1080 × 1920 px`) | 6–10 PNG | Simulasi uang / biaya *step-by-step* |
-| 4 | **`poster infografis`** | `3:16` (`750 × 4000 px`) | ~10 PNG | Edukasi visual / *cheat sheet* (*high bookmark*) |
-| 5 | **`bento 2x2`** | `5:7` (`1470 × 2048 px`) | 4–6 PNG | Mini *case study* / *moodboard* 4-panel per slide |
+| # | Nama Metode | Rasio & Resolusi Target | Jumlah Gambar | Tema Default | Fungsi Utama |
+|---|---|---|---|---|---|
+| 1 | **`many carousel`** | `1:5` (`800 × 4000 px`) | 10–20 PNG | Dark / Brand Gradient | Ranking cepat / *poll* komunitas |
+| 2 | **`treemap`** | `4:5` (`1600 × 2000 px`) | 1 PNG | Dark | Dominasi & pangsa pasar sekali lihat |
+| 3 | **`kartu animasi`** | `9:16` (`1080 × 1920 px`) | 6–10 PNG | Dark / Brand Grid | Simulasi uang / biaya *step-by-step* |
+| 4 | **`poster infografis`** | `3:16` (`750 × 4000 px`) | ~10 PNG | Bright Color-Block | Edukasi visual / *cheat sheet* (*high bookmark*) |
+| 5 | **`bento 2x2`** | `5:7` (`1470 × 2048 px`) | 4–6 PNG | Mixed Editorial | Mini *case study* / *moodboard* 4-panel per slide |
+| 6 | **`bubble scale`** | `4:5` (`1600 × 2000 px`) | 1 PNG | **Light Editorial** | Perbandingan skala & dominasi berbasis luas lingkaran |
+| 7 | **`podium tower`** | `4:5` (`1600 × 2000 px`) | 1 PNG | **Light Editorial** | Ranking Top 5–8 kolom vertikal berwarna + logo |
+| 8 | **`clean curve`** | `4:5` (`1600 × 2000 px`) | 1 PNG | **Light Editorial** | Kurva tren historis minimalis ala *The Economist* |
 
 ---
 
@@ -87,3 +90,46 @@ Unduh semua sampel sekaligus: [`00_samples.zip`](./samples/00_samples.zip)
 * **Sampel:**
 
 ![bento 2x2 sample](./samples/05_bento_2x2.jpg)
+
+---
+
+## 6. `bubble scale`
+* **Spesifikasi:** `1600 × 2000 px` (`4:5`), 1 gambar PNG utuh.
+* **Tema Default:** **Light Editorial** (latar off-white hangat agar kontras tinggi di *dark mode* X; varian gelap opsional).
+* **Anatomi Gambar:**
+  * Lingkaran *matte-ceramic* berwarna brand dengan **luas proporsional akurat (`area ∝ value`)**, disusun rapat tanpa tumpang tindih.
+  * Bola terbesar memuat ikon vektor + nama + angka besar + *pill* pangsa pasar; bola kecil memuat ticker + angka bersih.
+  * *Header* judul + total angka utama di atas, bar ringkasan hitam di bawah, dan sumber data kecil tipis di pojok kanan bawah (`Data: <Source> · <Mon YYYY>`).
+* **Gaya Hook:** Fakta skala yang mengejutkan dalam 1–2 baris singkat.
+* **Sampel:**
+
+![bubble scale sample](./samples/06_bubble_scale.png)
+
+---
+
+## 7. `podium tower`
+* **Spesifikasi:** `1600 × 2000 px` (`4:5`), 1 gambar PNG utuh (Top 5–8 entitas).
+* **Tema Default:** **Light Editorial** (latar terang bersih; varian gelap opsional).
+* **Anatomi Gambar:**
+  * Menara/kolom vertikal berwarna brand dengan kedalaman tonal halus, garis skala Y tipis di kiri, dan garis dasar hitam tegas.
+  * Medali logo bulat + angka besar bertengger rapi di atas puncak tiap kolom; persentase pangsa pasar (`%`) ditampilkan konsisten di seluruh kolom.
+  * Sumber data kecil tipis di pojok kanan bawah (`Data: <Source> · <Mon YYYY>`), tanpa paragraf tambahan.
+* **Gaya Hook:** Sorotan dominasi peringkat `#1` dibanding kompetitor terdekat.
+* **Sampel:**
+
+![podium tower sample](./samples/07_podium_tower.png)
+
+---
+
+## 8. `clean curve`
+* **Spesifikasi:** `1600 × 2000 px` (`4:5`), 1 gambar PNG utuh.
+* **Tema Default:** **Light Editorial** (latar krem editorial hangat ala *The Economist*; varian gelap opsional).
+* **Anatomi Gambar:**
+  * Bar aksen warna tipis di kiri atas, judul serif editorial tegas, dan strip 2–3 KPI angka utama tanpa kotak ramai.
+  * Satu garis kurva vektor tebal berwarna kontras dengan isian gradasi lembut, garis ambang penting halus, dan hanya 3–5 titik *milestone* kunci (awal, puncak/lembah, ATH, saat ini).
+  * Rentang periode di kiri bawah + sumber data kecil tipis di pojok kanan bawah (`Data: <Source> · <Mon YYYY>`).
+* **Gaya Hook:** Narasi pertumbuhan/siklus makro jangka panjang dalam 1 kalimat padat.
+* **Sampel:**
+
+![clean curve sample](./samples/08_clean_curve.png)
+

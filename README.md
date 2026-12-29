@@ -2,15 +2,18 @@
 
 High-resolution visual assets for X (Twitter) posts. See [`RULES.md`](./RULES.md) for all workflow, design, and packaging rules. Every collection starts with `00_<topic>.zip`, `00_preview_sheet.png`, and `00_hooks.md` (5+ English hooks & self-reply drafts) at the top of its folder.
 
-## 5 Visual Methods ([Full Guide & Samples](./formats/README.md))
+## 8 Visual Methods ([Full Guide & Samples](./formats/README.md))
 
 1. **`many carousel`** (`1:5`, `800×4000 px`) — dark-gradient vertical strips for rankings or polls ([sample](./formats/samples/01_many_carousel.png))
 2. **`treemap`** (`4:5`, `1600×2000 px`) — single proportional grid (`area ∝ √value`) for market dominance ([sample](./formats/samples/02_treemap.png))
 3. **`kartu animasi`** (`9:16`, `1080×1920 px`) — step-by-step fintech flow / simulation cards ([sample](./formats/samples/03_kartu_animasi.jpg))
 4. **`poster infografis`** (`3:16`, `750×4000 px`) — bright color-blocked educational diagrams + takeaway box ([sample](./formats/samples/04_poster_infografis.jpg))
 5. **`bento 2x2`** (`5:7`, `1470×2048 px`) — 2×2 4-panel case study / moodboard collage per slide ([sample](./formats/samples/05_bento_2x2.jpg))
+6. **`bubble scale`** (`4:5`, `1600×2000 px`, *Light Editorial*) — true area-proportional bubble cluster for market dominance ([sample](./formats/samples/06_bubble_scale.png))
+7. **`podium tower`** (`4:5`, `1600×2000 px`, *Light Editorial*) — colorful vertical ranking towers with floating logos & share badges ([sample](./formats/samples/07_podium_tower.png))
+8. **`clean curve`** (`4:5`, `1600×2000 px`, *Light Editorial*) — minimalist Economist-style single trend curve with milestone callouts ([sample](./formats/samples/08_clean_curve.png))
 
-Download all 5 sample references: [`formats/samples/00_samples.zip`](./formats/samples/00_samples.zip)
+Preview all 8 methods: [`formats/samples/00_preview_sheet.png`](./formats/samples/00_preview_sheet.png) · Download all 8 samples: [`formats/samples/00_samples.zip`](./formats/samples/00_samples.zip)
 
 ---
 
